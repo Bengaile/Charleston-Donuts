@@ -1,1 +1,0 @@
-/* Cart launcher paused while online ordering is unavailable. */

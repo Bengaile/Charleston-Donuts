@@ -1,1 +1,0 @@
-/* Online ordering paused pending approved launch. Previous implementation is retained in Git history. */
