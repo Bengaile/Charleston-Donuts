@@ -8,14 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Caveat:wght@600;700&family=Lato:wght@400;600;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
-<link rel="stylesheet" href="assets/css/header-cart.css">
+
 <link rel="stylesheet" href="assets/css/brand-link-location.css">
 </head>
 <body>
-<button class="dc-global-cart-launcher is-empty" id="dc-global-cart-launcher" type="button" aria-label="Open cart with 0 items">
-  <span class="dc-global-cart-icon" aria-hidden="true">🛒</span>
-  <span class="dc-global-cart-count" id="dc-global-cart-count">0</span>
-</button>
+
 <header class="site-header">
   <div class="nav-wrap">
     <a href="index.html" class="brand">
@@ -38,7 +35,7 @@
       <a href="about.html">Our Story</a>
       <a href="gallery.html">Gallery</a>
       <a href="contact.html" class="btn btn-outline" style="padding:9px 18px;font-size:0.88rem;">Visit Us</a>
-      <a href="order.html" class="btn btn-primary" style="padding:9px 18px;font-size:0.88rem;">Order Ahead</a>
+      <a href="tel:+13049254261" class="btn btn-primary" style="padding:9px 18px;font-size:0.88rem;">Call to Order</a>
     </nav>
   </div>
 </header>
@@ -57,71 +54,19 @@
         <span class="badge badge-gold">Birthday Favorite</span>
         <h2 class="mt-0">A Birthday Treat, On Us</h2>
       </div>
-      <p>Join Sweet Rewards and receive a birthday treat during your birthday week. It&rsquo;s our way of saying thanks for being part of the Donut Connection Charleston family.</p>
+      <p>Sweet Rewards is planned as a way to thank our Donut Connection Charleston family. Online signup is not available yet.</p>
       <p class="muted">More ways to save are on the way:</p>
       <ul style="padding-left:20px;color:var(--chocolate-soft);">
         <li>Buy-a-dozen, get-one-free style offers <span class="small">(coming soon)</span></li>
         <li>Seasonal coupons <span class="small">(coming soon)</span></li>
         <li>First word on new and returning flavors <span class="small">(coming soon)</span></li>
       </ul>
-      <p class="small muted">We&rsquo;re keeping this simple to start &mdash; your info goes into a list Theresa uses to send birthday treats and the occasional sweet update. No complicated points or apps required.</p>
+      <p class="small muted">Please ask the shop about the program before providing any personal information.</p>
     </div>
 
     <div class="card">
-      <h3>Sign Up for Sweet Rewards</h3>
-      <p class="small muted">Formspree-ready. Replace <code>REPLACE_WITH_FORM_ID</code> with your Formspree form ID. Submissions can also feed into a simple Google Sheet or email list &mdash; see note in code comments.</p>
-      <!--
-        NOTE TO OWNER / DEVELOPER: Sweet Rewards intentionally does not build
-        complex loyalty/points logic. For now, this form simply captures
-        customer info (name, email, phone, birthday month/day, and consent)
-        so Theresa can manually send birthday treats and occasional offers.
-        Formspree submissions can be routed into a Google Sheet via Zapier/
-        Make for easy list management, or exported into an email marketing
-        tool (Mailchimp, etc.) later if desired.
-      -->
-      <form action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST">
-        <input type="hidden" name="_subject" value="New Sweet Rewards Signup">
-
-        <div class="form-row">
-          <div class="field">
-            <label for="rw-name">Name</label>
-            <input type="text" id="rw-name" name="name" required>
-          </div>
-          <div class="field">
-            <label for="rw-phone">Phone</label>
-            <input type="tel" id="rw-phone" name="phone">
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="rw-email">Email</label>
-          <input type="email" id="rw-email" name="email" required>
-        </div>
-
-        <div class="form-row">
-          <div class="field">
-            <label for="rw-bday-month">Birthday Month</label>
-            <select id="rw-bday-month" name="birthday_month" required>
-              <option value="">Select month</option>
-              <option>January</option><option>February</option><option>March</option>
-              <option>April</option><option>May</option><option>June</option>
-              <option>July</option><option>August</option><option>September</option>
-              <option>October</option><option>November</option><option>December</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="rw-bday-day">Birthday Day</label>
-            <input type="number" id="rw-bday-day" name="birthday_day" min="1" max="31" required>
-          </div>
-        </div>
-
-        <div class="checkbox-row field">
-          <input type="checkbox" id="rw-permission" name="marketing_permission" value="yes" required>
-          <label for="rw-permission">Yes, I&rsquo;d like to receive birthday treat reminders and occasional offers from Donut Connection Charleston.</label>
-        </div>
-
-        <button type="submit" class="btn btn-primary btn-block">Join Sweet Rewards</button>
-      </form>
+      <h3>Sweet Rewards Signup</h3>
+      <p>Online submissions are temporarily unavailable. Please call the shop for assistance.</p><a class="btn btn-primary" href="tel:+13049254261">Call (304) 925-4261</a>
     </div>
   </div>
 </section>
@@ -130,7 +75,7 @@
   <div class="container cta-band">
     <h2>More to Come</h2>
     <p style="color:var(--deep-coffee);">We&rsquo;re building Sweet Rewards step by step &mdash; punch cards, seasonal flavor drops, and more are on the way as the program grows.</p>
-    <a href="order.html" class="btn btn-secondary">Order Ahead in the Meantime</a>
+    <a href="tel:+13049254261" class="btn btn-secondary">Call to Order</a>
   </div>
 </section>
 <footer class="site-footer">
@@ -140,11 +85,7 @@
         <h4>Donut Connection Charleston</h4>
         <p class="small">3509 MacCorkle Ave SE<br>Charleston, WV 25302</p>
         <p class="small">Phone: <a href="tel:3049254261">(304) 925-4261</a><br>Email: order.donutconnectionwv@gmail.com</p>
-        <div class="social-row">
-          <a href="#" aria-label="Facebook">f</a>
-          <a href="#" aria-label="Instagram">ig</a>
-          <a href="#" aria-label="Google Reviews">G</a>
-        </div>
+        
       </div>
       <div>
         <h4>Explore</h4>
@@ -175,14 +116,13 @@
       Website developed by <a href="https://gbipartnersllc.com" target="_blank" rel="noopener noreferrer">GBI Partners</a>.<br>
       <span class="footer-legal-links" style="opacity:0.62;font-size:0.78rem;white-space:nowrap;">
         <a href="privacy.html">Privacy Policy</a> <span aria-hidden="true">|</span>
-        <a href="terms.html">Terms of Use</a> <span aria-hidden="true">|</span>
-        <a href="portal.html">Owner Portal</a>
+        <a href="terms.html">Terms of Use</a>
       </span>
     </div>
   </div>
 </footer>
 
 <script src="assets/js/main.js"></script>
-<script src="assets/js/header-cart.js"></script>
+
 </body>
 </html>
